@@ -4,6 +4,54 @@ LoveConnect is a full-stack dating and social matching application built with Re
 
 The project combines real-time communication, database management, authentication, application security and administrative tools. It features a Hebrew user interface.
 
+## Application Preview
+
+**Login and Registration**
+
+![Login](photos/Screenshot%202026-12-29%20024142.png)
+
+**User Search and Filtering**
+
+![Search](photos/Screenshot%202026-12-29%20024208.png)
+
+**Real-Time Messaging**
+
+![Chat](photos/Screenshot%202026-12-29%20024200.png)
+
+<details>
+<summary><b>Profile and Matching</b></summary>
+
+**Profile Management**
+
+![Profile](photos/Screenshot%202026-12-29%20024154.png)
+
+**Mutual Matches**
+
+![Matches](photos/Screenshot%202026-12-29%20024204.png)
+
+</details>
+
+<details>
+<summary><b>Administration and Security</b></summary>
+
+**Admin Dashboard**
+
+![Dashboard](photos/Screenshot%202026-12-29%20024416.png)
+
+**User Reports**
+
+![Reports](photos/Screenshot%202026-12-29%20024434.png)
+
+**Activity Logs**
+
+![Logs](photos/Screenshot%202026-12-29%20024526.png)
+
+**User Management**
+
+![Users](photos/Screenshot%202026-12-29%20024559.png)
+
+</details>
+
 **Technologies**
 
 - Frontend: React, JavaScript, CSS, Vite

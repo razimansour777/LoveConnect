@@ -1,0 +1,30 @@
+{
+  "conversations": [
+    {
+      "users": ["noa_levi", "itay_levi"],
+      "messages": [
+        { "from": "itay_levi", "text": "היי נועה! איזה כיף שיש לנו התאמה 🙂", "minutes_ago": 4320, "read": true },
+        { "from": "noa_levi", "text": "היי איתי! גם אני שמחה. מה שלומך?", "minutes_ago": 4300, "read": true },
+        { "from": "itay_levi", "text": "מצוין, חזרתי עכשיו מטיול בגליל. היה מדהים", "minutes_ago": 4200, "read": true },
+        { "from": "noa_levi", "text": "😍", "minutes_ago": 4190, "read": true },
+        { "from": "itay_levi", "text": "בא לך לצאת לטיול ביחד בסוף השבוע?", "minutes_ago": 90, "read": false },
+        { "from": "itay_levi", "text": "אפשר גם רק קפה ☕", "minutes_ago": 85, "read": false }
+      ]
+    },
+    {
+      "users": ["noa_levi", "nadav_cohen"],
+      "messages": [
+        { "from": "nadav_cohen", "text": "שלום נועה, שמח שיש התאמה!", "minutes_ago": 2880, "read": true },
+        { "from": "noa_levi", "text": "גם אני 😊 ספר לי קצת על עצמך", "minutes_ago": 2870, "read": true },
+        { "from": "noa_levi", "text": "ואתה מכיר מקום טוב לקפה?", "minutes_ago": 30, "read": false }
+      ]
+    },
+    {
+      "users": ["yossi_cohen", "michal_avraham"],
+      "messages": [
+        { "from": "michal_avraham", "text": "היי יוסי 👋", "minutes_ago": 1500, "read": true },
+        { "from": "yossi_cohen", "text": "היי מיכל! מה נשמע?", "minutes_ago": 1490, "read": true }
+      ]
+    }
+  ]
+}

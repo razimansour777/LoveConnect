@@ -1,0 +1,26 @@
+{
+  "page_size": 12,
+  "default_sort": "newest",
+  "sorts": [
+    {
+      "value": "newest",
+      "label": "הצטרפו לאחרונה",
+      "order_by": "created_at DESC, user_id DESC"
+    },
+    {
+      "value": "age_asc",
+      "label": "גיל: מהצעיר למבוגר",
+      "order_by": "age ASC, user_id ASC"
+    },
+    {
+      "value": "age_desc",
+      "label": "גיל: מהמבוגר לצעיר",
+      "order_by": "age DESC, user_id ASC"
+    },
+    {
+      "value": "name",
+      "label": "שם (א-ת)",
+      "order_by": "full_name ASC, user_id ASC"
+    }
+  ]
+}

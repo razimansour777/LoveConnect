@@ -1,0 +1,14 @@
+{
+  "clean_pair": ["maya_mizrahi", "eitan_golan"],
+  "likes": [
+    { "sender": "noa_levi", "receiver": "itay_levi", "days_ago": 10 },
+    { "sender": "itay_levi", "receiver": "noa_levi", "days_ago": 9 },
+    { "sender": "nadav_cohen", "receiver": "noa_levi", "days_ago": 7 },
+    { "sender": "noa_levi", "receiver": "nadav_cohen", "days_ago": 6 },
+    { "sender": "yossi_cohen", "receiver": "michal_avraham", "days_ago": 5 },
+    { "sender": "michal_avraham", "receiver": "yossi_cohen", "days_ago": 4 },
+    { "sender": "daniel_peretz", "receiver": "noa_levi", "days_ago": 3 },
+    { "sender": "shira_biton", "receiver": "yossi_cohen", "days_ago": 2 },
+    { "sender": "noa_levi", "receiver": "omer_shapira", "days_ago": 1 }
+  ]
+}

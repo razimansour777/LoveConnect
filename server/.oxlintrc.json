@@ -1,0 +1,13 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["oxc", "node"],
+  "env": {
+    "node": true,
+    "es2024": true
+  },
+  "ignorePatterns": ["uploads/**"],
+  "rules": {
+    "no-undef": "error",
+    "no-unused-vars": ["warn", { "argsIgnorePattern": "^_|^next$|^req$|^res$", "varsIgnorePattern": "^_", "ignoreRestSiblings": true }]
+  }
+}

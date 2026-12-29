@@ -1,0 +1,14 @@
+// Shared layout for logged-in pages: top navigation + the page.
+import { Outlet } from 'react-router-dom'
+import NavBar from './NavBar.jsx'
+
+export default function AppLayout() {
+  return (
+    <>
+      <NavBar />
+      <main className="app-main">
+        <Outlet />
+      </main>
+    </>
+  )
+}

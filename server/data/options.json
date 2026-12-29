@@ -1,0 +1,323 @@
+{
+  "genders": [
+    {
+      "value": "זכר",
+      "label": "זכר"
+    },
+    {
+      "value": "נקבה",
+      "label": "נקבה"
+    }
+  ],
+  "interests": [
+    {
+      "value": "מוזיקה",
+      "label": "מוזיקה"
+    },
+    {
+      "value": "טיולים בעולם",
+      "label": "טיולים בעולם"
+    },
+    {
+      "value": "ספורט",
+      "label": "ספורט"
+    },
+    {
+      "value": "בישול",
+      "label": "בישול"
+    },
+    {
+      "value": "סרטים",
+      "label": "סרטים"
+    },
+    {
+      "value": "קריאה",
+      "label": "קריאה"
+    },
+    {
+      "value": "טיולים בטבע",
+      "label": "טיולים בטבע"
+    },
+    {
+      "value": "צילום",
+      "label": "צילום"
+    },
+    {
+      "value": "ריקוד",
+      "label": "ריקוד"
+    },
+    {
+      "value": "גיימינג",
+      "label": "גיימינג"
+    },
+    {
+      "value": "אמנות",
+      "label": "אמנות"
+    },
+    {
+      "value": "יוגה",
+      "label": "יוגה"
+    },
+    {
+      "value": "ים",
+      "label": "ים"
+    },
+    {
+      "value": "קפה",
+      "label": "קפה"
+    },
+    {
+      "value": "חיות מחמד",
+      "label": "חיות מחמד"
+    },
+    {
+      "value": "טכנולוגיה",
+      "label": "טכנולוגיה"
+    }
+  ],
+  "cities": [
+    "תל אביב",
+    "ירושלים",
+    "חיפה",
+    "באר שבע",
+    "ראשון לציון",
+    "פתח תקווה",
+    "נתניה",
+    "אשדוד",
+    "חולון",
+    "רמת גן",
+    "הרצליה",
+    "כפר סבא",
+    "רחובות",
+    "מודיעין",
+    "אילת"
+  ],
+  "message_types": [
+    {
+      "value": "text",
+      "label": "טקסט"
+    },
+    {
+      "value": "image",
+      "label": "תמונה"
+    },
+    {
+      "value": "emoji",
+      "label": "אימוג'י"
+    }
+  ],
+  "report_statuses": [
+    {
+      "value": "open",
+      "label": "פתוח",
+      "is_open": true
+    },
+    {
+      "value": "reviewing",
+      "label": "בבדיקה",
+      "is_open": true
+    },
+    {
+      "value": "resolved",
+      "label": "טופל"
+    },
+    {
+      "value": "dismissed",
+      "label": "נדחה"
+    }
+  ],
+  "report_reasons": [
+    {
+      "value": "הטרדה",
+      "label": "הטרדה"
+    },
+    {
+      "value": "תוכן פוגעני או לא הולם",
+      "label": "תוכן פוגעני או לא הולם"
+    },
+    {
+      "value": "פרופיל מזויף",
+      "label": "פרופיל מזויף"
+    },
+    {
+      "value": "ספאם או פרסום",
+      "label": "ספאם או פרסום"
+    },
+    {
+      "value": "התנהגות לא הולמת בצ'אט",
+      "label": "התנהגות לא הולמת בצ'אט"
+    },
+    {
+      "value": "אחר",
+      "label": "אחר"
+    }
+  ],
+  "account_types": [
+    {
+      "value": "user",
+      "label": "משתמש"
+    },
+    {
+      "value": "admin",
+      "label": "מנהל"
+    }
+  ],
+  "action_types": [
+    {
+      "value": "register",
+      "label": "הרשמה"
+    },
+    {
+      "value": "verify_email",
+      "label": "אימות כתובת דוא\"ל"
+    },
+    {
+      "value": "login",
+      "label": "התחברות"
+    },
+    {
+      "value": "login_failed",
+      "label": "ניסיון התחברות כושל"
+    },
+    {
+      "value": "login_blocked",
+      "label": "ניסיון התחברות של משתמש חסום"
+    },
+    {
+      "value": "rate_limited",
+      "label": "חריגה ממגבלת ניסיונות"
+    },
+    {
+      "value": "admin_login",
+      "label": "התחברות מנהל"
+    },
+    {
+      "value": "admin_access_denied",
+      "label": "ניסיון גישה לאזור הניהול נדחה"
+    },
+    {
+      "value": "admin_view_dashboard",
+      "label": "צפייה בלוח הבקרה"
+    },
+    {
+      "value": "admin_view_users",
+      "label": "צפייה ברשימת המשתמשים"
+    },
+    {
+      "value": "admin_view_reports",
+      "label": "צפייה בדיווחים"
+    },
+    {
+      "value": "admin_view_logs",
+      "label": "צפייה ביומן הפעולות"
+    },
+    {
+      "value": "logout",
+      "label": "התנתקות"
+    },
+    {
+      "value": "password_reset_request",
+      "label": "בקשת איפוס סיסמה"
+    },
+    {
+      "value": "password_reset",
+      "label": "איפוס סיסמה"
+    },
+    {
+      "value": "password_reset_failed",
+      "label": "איפוס סיסמה נכשל"
+    },
+    {
+      "value": "update_profile",
+      "label": "עדכון פרופיל"
+    },
+    {
+      "value": "complete_profile",
+      "label": "השלמת פרופיל"
+    },
+    {
+      "value": "view_profile",
+      "label": "צפייה בפרופיל"
+    },
+    {
+      "value": "upload_image",
+      "label": "העלאת תמונה"
+    },
+    {
+      "value": "upload_image_failed",
+      "label": "העלאת תמונה נכשלה"
+    },
+    {
+      "value": "remove_image",
+      "label": "הסרת תמונה"
+    },
+    {
+      "value": "search",
+      "label": "חיפוש משתמשים"
+    },
+    {
+      "value": "like",
+      "label": "לייק"
+    },
+    {
+      "value": "match",
+      "label": "התאמה"
+    },
+    {
+      "value": "like_failed",
+      "label": "שליחת לייק נכשלה"
+    },
+    {
+      "value": "view_matches",
+      "label": "צפייה בהתאמות"
+    },
+    {
+      "value": "view_likes_received",
+      "label": "צפייה בלייקים שהתקבלו"
+    },
+    {
+      "value": "message",
+      "label": "שליחת הודעה"
+    },
+    {
+      "value": "message_failed",
+      "label": "שליחת הודעה נכשלה"
+    },
+    {
+      "value": "open_chat",
+      "label": "פתיחת צ'אט"
+    },
+    {
+      "value": "open_chat_denied",
+      "label": "ניסיון פתיחת צ'אט נדחה"
+    },
+    {
+      "value": "report_user",
+      "label": "דיווח על משתמש"
+    },
+    {
+      "value": "report_failed",
+      "label": "דיווח נכשל"
+    },
+    {
+      "value": "admin_block_user",
+      "label": "חסימת משתמש"
+    },
+    {
+      "value": "admin_unblock_user",
+      "label": "ביטול חסימה"
+    },
+    {
+      "value": "admin_delete_user",
+      "label": "מחיקת משתמש"
+    },
+    {
+      "value": "admin_update_report",
+      "label": "עדכון דיווח"
+    },
+    {
+      "value": "admin_action_failed",
+      "label": "פעולת ניהול נכשלה"
+    }
+  ]
+}

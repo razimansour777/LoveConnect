@@ -1,0 +1,27 @@
+{
+  "logs_page_size": 50,
+  "search_max_length": 100,
+  "default_user_filter": "all",
+  "user_filters": [
+    {
+      "value": "all",
+      "label": "כל המשתמשים",
+      "where": null
+    },
+    {
+      "value": "active",
+      "label": "משתמשים פעילים",
+      "where": "account_type = 'user' AND is_blocked = 0"
+    },
+    {
+      "value": "blocked",
+      "label": "משתמשים חסומים",
+      "where": "is_blocked = 1"
+    },
+    {
+      "value": "admins",
+      "label": "מנהלים",
+      "where": "account_type = 'admin'"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "email": {
+    "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$",
+    "max_length": 255
+  },
+  "username": {
+    "pattern": "^[A-Za-z0-9_]{3,30}$",
+    "min_length": 3,
+    "max_length": 30
+  },
+  "full_name": {
+    "min_length": 2,
+    "max_length": 100
+  },
+  "password": {
+    "min_length": 8,
+    "max_length": 72,
+    "require_letter": true,
+    "require_digit": true
+  },
+  "age": {
+    "min": 18,
+    "max": 40
+  },
+  "bio": {
+    "max_length": 500
+  },
+  "interests": {
+    "min_count": 1,
+    "max_count": 8,
+    "max_total_length": 500
+  },
+  "image": {
+    "max_mb": 8,
+    "types": [
+      "jpg",
+      "png",
+      "webp"
+    ],
+    "accept": "image/jpeg,image/png,image/webp"
+  },
+  "report": {
+    "details_max_length": 200,
+    "details_required_for": [
+      "אחר"
+    ],
+    "admin_notes_max_length": 500
+  },
+  "profile_complete": {
+    "required": [
+      "full_name",
+      "age",
+      "gender",
+      "location",
+      "bio",
+      "interests",
+      "profile_image_url"
+    ]
+  }
+}

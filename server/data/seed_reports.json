@@ -1,0 +1,53 @@
+{
+  "reports": [
+    {
+      "reporter": "yossi_cohen",
+      "reported": "shira_biton",
+      "reason": "ספאם או פרסום",
+      "status": "open",
+      "days_ago": 1
+    },
+    {
+      "reporter": "michal_avraham",
+      "reported": "daniel_peretz",
+      "reason": "הטרדה",
+      "details": "שולח הודעות שוב ושוב גם אחרי שביקשתי להפסיק",
+      "status": "open",
+      "days_ago": 2
+    },
+    {
+      "reporter": "tamar_azulay",
+      "reported": "daniel_peretz",
+      "reason": "התנהגות לא הולמת בצ'אט",
+      "status": "open",
+      "days_ago": 3
+    },
+    {
+      "reporter": "liat_dahan",
+      "reported": "avi_friedman",
+      "reason": "פרופיל מזויף",
+      "details": "התמונות לקוחות מאתר אחר",
+      "status": "reviewing",
+      "days_ago": 4
+    },
+    {
+      "reporter": "hila_katz",
+      "reported": "dana_vaknin",
+      "reason": "תוכן פוגעני או לא הולם",
+      "status": "resolved",
+      "admin_notes": "המשתמשת נחסמה לאחר בדיקה",
+      "days_ago": 8,
+      "resolved_days_ago": 7
+    },
+    {
+      "reporter": "rotem_segal",
+      "reported": "omer_shapira",
+      "reason": "אחר",
+      "details": "לא ענה לי להודעות",
+      "status": "dismissed",
+      "admin_notes": "אין הפרה של כללי האתר",
+      "days_ago": 6,
+      "resolved_days_ago": 5
+    }
+  ]
+}

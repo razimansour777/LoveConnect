@@ -1,0 +1,682 @@
+[
+  {
+    "email": "admin@loveconnect.local",
+    "username": "admin",
+    "password": "Admin123!",
+    "full_name": "מנהל המערכת",
+    "age": null,
+    "gender": null,
+    "location": null,
+    "bio": "חשבון מנהל של LoveConnect",
+    "interests": [],
+    "account_type": "admin",
+    "joined_days_ago": 200
+  },
+  {
+    "email": "noa@loveconnect.local",
+    "username": "noa_levi",
+    "password": "Test123!",
+    "full_name": "נועה לוי",
+    "age": 26,
+    "gender": "נקבה",
+    "location": "תל אביב",
+    "bio": "אוהבת קפה של בוקר, ים בשקיעה ומוזיקה טובה. מחפשת מישהו לצחוק איתו.",
+    "interests": [
+      "קפה",
+      "ים",
+      "מוזיקה",
+      "יוגה"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 120
+  },
+  {
+    "email": "yossi@loveconnect.local",
+    "username": "yossi_cohen",
+    "password": "Test123!",
+    "full_name": "יוסי כהן",
+    "age": 31,
+    "gender": "זכר",
+    "location": "ירושלים",
+    "bio": "מהנדס תוכנה ביום, שף חובב בערב. תמיד שמח לגלות מסעדה חדשה.",
+    "interests": [
+      "טכנולוגיה",
+      "בישול",
+      "טיולים בטבע"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 95
+  },
+  {
+    "email": "maya@loveconnect.local",
+    "username": "maya_mizrahi",
+    "password": "Test123!",
+    "full_name": "מאיה מזרחי",
+    "age": 23,
+    "gender": "נקבה",
+    "location": "חיפה",
+    "bio": "סטודנטית לאמנות, מצלמת כל דבר יפה שאני רואה. בואו נטייל בכרמל.",
+    "interests": [
+      "אמנות",
+      "צילום",
+      "טיולים בטבע"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 88
+  },
+  {
+    "email": "daniel@loveconnect.local",
+    "username": "daniel_peretz",
+    "password": "Test123!",
+    "full_name": "דניאל פרץ",
+    "age": 28,
+    "gender": "זכר",
+    "location": "רמת גן",
+    "bio": "רץ מרתונים, אוהב כדורגל ובירה קרה עם חברים. מחפש קשר רציני.",
+    "interests": [
+      "ספורט",
+      "מוזיקה",
+      "טיולים בעולם"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 80
+  },
+  {
+    "email": "shira@loveconnect.local",
+    "username": "shira_biton",
+    "password": "Test123!",
+    "full_name": "שירה ביטון",
+    "age": 35,
+    "gender": "נקבה",
+    "location": "הרצליה",
+    "bio": "אוהבת ספרים, כלבים ושיחות עמוקות עד מאוחר בלילה.",
+    "interests": [
+      "קריאה",
+      "חיות מחמד",
+      "קפה",
+      "סרטים"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 74
+  },
+  {
+    "email": "avi@loveconnect.local",
+    "username": "avi_friedman",
+    "password": "Test123!",
+    "full_name": "אבי פרידמן",
+    "age": 39,
+    "gender": "זכר",
+    "location": "כפר סבא",
+    "bio": "גרוש, אבא לשניים, אוהב טיולים בצפון ובישול על האש.",
+    "interests": [
+      "בישול",
+      "טיולים בטבע",
+      "טיולים בעולם"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 66
+  },
+  {
+    "email": "tamar@loveconnect.local",
+    "username": "tamar_azulay",
+    "password": "Test123!",
+    "full_name": "תמר אזולאי",
+    "age": 19,
+    "gender": "נקבה",
+    "location": "באר שבע",
+    "bio": "רקדנית, אוהבת מסיבות וסרטי אימה. החיים קצרים, בואו ניהנה.",
+    "interests": [
+      "ריקוד",
+      "סרטים",
+      "מוזיקה"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 60
+  },
+  {
+    "email": "omer@loveconnect.local",
+    "username": "omer_shapira",
+    "password": "Test123!",
+    "full_name": "עומר שפירא",
+    "age": 24,
+    "gender": "זכר",
+    "location": "נתניה",
+    "bio": "גיימר וגולש. בבוקר בים, בערב מול המסך. מחפש מישהי עם חוש הומור.",
+    "interests": [
+      "גיימינג",
+      "ים",
+      "טכנולוגיה"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 52
+  },
+  {
+    "email": "liat@loveconnect.local",
+    "username": "liat_dahan",
+    "password": "Test123!",
+    "full_name": "ליאת דהן",
+    "age": 30,
+    "gender": "נקבה",
+    "location": "מודיעין",
+    "bio": "מורה ליוגה, טבעונית, אוהבת שקט, טבע וטיולים לחו\"ל.",
+    "interests": [
+      "יוגה",
+      "טיולים בעולם",
+      "בישול",
+      "חיות מחמד"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 45
+  },
+  {
+    "email": "eitan@loveconnect.local",
+    "username": "eitan_golan",
+    "password": "Test123!",
+    "full_name": "איתן גולן",
+    "age": 33,
+    "gender": "זכר",
+    "location": "אשדוד",
+    "bio": "צלם חתונות, אוהב קפה טוב ושיחות על הכול. מאמין באהבה ממבט ראשון.",
+    "interests": [
+      "צילום",
+      "קפה",
+      "אמנות",
+      "מוזיקה"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 40
+  },
+  {
+    "email": "yael@loveconnect.local",
+    "username": "yael_ben_david",
+    "password": "Test123!",
+    "full_name": "יעל בן דוד",
+    "age": 25,
+    "gender": "נקבה",
+    "location": "תל אביב",
+    "bio": "גרה ליד הים, רוקדת סלסה ושותה יותר מדי קפה.",
+    "interests": [
+      "ים",
+      "קפה",
+      "ריקוד"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 3
+  },
+  {
+    "email": "michal@loveconnect.local",
+    "username": "michal_avraham",
+    "password": "Test123!",
+    "full_name": "מיכל אברהם",
+    "age": 28,
+    "gender": "נקבה",
+    "location": "חיפה",
+    "bio": "ספרנית ביום, צופה בסרטים בלילה. מחפשת שיחות טובות.",
+    "interests": [
+      "קפה",
+      "קריאה",
+      "סרטים"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 8
+  },
+  {
+    "email": "hila@loveconnect.local",
+    "username": "hila_katz",
+    "password": "Test123!",
+    "full_name": "הילה כץ",
+    "age": 32,
+    "gender": "נקבה",
+    "location": "תל אביב",
+    "bio": "מפתחת משחקים ורצה 10 ק\"מ כל בוקר.",
+    "interests": [
+      "ספורט",
+      "טכנולוגיה",
+      "גיימינג"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 12
+  },
+  {
+    "email": "rotem@loveconnect.local",
+    "username": "rotem_segal",
+    "password": "Test123!",
+    "full_name": "רותם סגל",
+    "age": 25,
+    "gender": "נקבה",
+    "location": "חיפה",
+    "bio": "מאיירת וצלמת חובבת. הכרמל הוא הסטודיו שלי.",
+    "interests": [
+      "אמנות",
+      "צילום"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 15
+  },
+  {
+    "email": "adi@loveconnect.local",
+    "username": "adi_mor",
+    "password": "Test123!",
+    "full_name": "עדי מור",
+    "age": 24,
+    "gender": "נקבה",
+    "location": "תל אביב",
+    "bio": "מורה ליוגה, גולשת בבקרים.",
+    "interests": [
+      "ים",
+      "יוגה"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 18
+  },
+  {
+    "email": "keren@loveconnect.local",
+    "username": "keren_halevi",
+    "password": "Test123!",
+    "full_name": "קרן הלוי",
+    "age": 33,
+    "gender": "נקבה",
+    "location": "חיפה",
+    "bio": "אחות בבית חולים, אוהבת שקיעות בבת גלים.",
+    "interests": [
+      "קפה",
+      "ים"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 21
+  },
+  {
+    "email": "sapir@loveconnect.local",
+    "username": "sapir_ohana",
+    "password": "Test123!",
+    "full_name": "ספיר אוחנה",
+    "age": 18,
+    "gender": "נקבה",
+    "location": "ירושלים",
+    "bio": "סטודנטית שנה ראשונה, שרה במקהלה.",
+    "interests": [
+      "מוזיקה",
+      "ריקוד",
+      "סרטים"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 1
+  },
+  {
+    "email": "orly@loveconnect.local",
+    "username": "orly_shalom",
+    "password": "Test123!",
+    "full_name": "אורלי שלום",
+    "age": 40,
+    "gender": "נקבה",
+    "location": "ירושלים",
+    "bio": "אמא לשני כלבים ואופה עוגות מעולות.",
+    "interests": [
+      "בישול",
+      "קריאה",
+      "חיות מחמד"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 30
+  },
+  {
+    "email": "gal@loveconnect.local",
+    "username": "gal_rosen",
+    "password": "Test123!",
+    "full_name": "גל רוזן",
+    "age": 29,
+    "gender": "נקבה",
+    "location": "ראשון לציון",
+    "bio": "דיילת, כבר ביקרתי ב-40 מדינות.",
+    "interests": [
+      "ים",
+      "קפה",
+      "טיולים בעולם"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 34
+  },
+  {
+    "email": "noy@loveconnect.local",
+    "username": "noy_elkayam",
+    "password": "Test123!",
+    "full_name": "נוי אלקיים",
+    "age": 27,
+    "gender": "נקבה",
+    "location": "תל אביב",
+    "bio": "אוהבת הכול וכולם. שמונה תחומי עניין ועוד מקום לאחד.",
+    "interests": [
+      "מוזיקה",
+      "טיולים בעולם",
+      "ספורט",
+      "בישול",
+      "סרטים",
+      "ים",
+      "קפה",
+      "צילום"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 5
+  },
+  {
+    "email": "dana@loveconnect.local",
+    "username": "dana_vaknin",
+    "password": "Test123!",
+    "full_name": "דנה וקנין",
+    "age": 30,
+    "gender": "נקבה",
+    "location": "חיפה",
+    "bio": "משתמשת חסומה לצורך בדיקה.",
+    "interests": [
+      "ים",
+      "טיולים בטבע"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 25,
+    "is_blocked": true
+  },
+  {
+    "email": "inbar@loveconnect.local",
+    "username": "inbar_golan",
+    "password": "Test123!",
+    "full_name": "ענבר גולן",
+    "age": 31,
+    "gender": "נקבה",
+    "location": "פתח תקווה",
+    "bio": "פסיכולוגית, אוהבת ספרים ושקט.",
+    "interests": [
+      "יוגה",
+      "קריאה"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 38
+  },
+  {
+    "email": "lior@loveconnect.local",
+    "username": "lior_tal",
+    "password": "Test123!",
+    "full_name": "ליאור טל",
+    "age": 22,
+    "gender": "נקבה",
+    "location": "חולון",
+    "bio": "סטודנטית למדעי המחשב, גיימרית בנשמה.",
+    "interests": [
+      "גיימינג",
+      "טכנולוגיה",
+      "מוזיקה"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 42
+  },
+  {
+    "email": "shani@loveconnect.local",
+    "username": "shani_barak",
+    "password": "Test123!",
+    "full_name": "שני ברק",
+    "age": 36,
+    "gender": "נקבה",
+    "location": "רמת גן",
+    "bio": "מעצבת פנים, מטיילת בכל הזדמנות.",
+    "interests": [
+      "טיולים בעולם",
+      "קפה",
+      "אמנות"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 48
+  },
+  {
+    "email": "ella@loveconnect.local",
+    "username": "ella_new",
+    "password": "Test123!",
+    "full_name": "אלה חדשה",
+    "age": null,
+    "gender": "נקבה",
+    "location": null,
+    "bio": "פרופיל חלקי לצורך בדיקה: אין גיל ואין עיר.",
+    "interests": [],
+    "account_type": "user",
+    "joined_days_ago": 2
+  },
+  {
+    "email": "itay@loveconnect.local",
+    "username": "itay_levi",
+    "password": "Test123!",
+    "full_name": "איתי לוי",
+    "age": 25,
+    "gender": "זכר",
+    "location": "תל אביב",
+    "bio": "מאמן כושר, גולש ושותה אספרסו כפול.",
+    "interests": [
+      "ים",
+      "קפה",
+      "ספורט"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 4
+  },
+  {
+    "email": "nadav@loveconnect.local",
+    "username": "nadav_cohen",
+    "password": "Test123!",
+    "full_name": "נדב כהן",
+    "age": 29,
+    "gender": "זכר",
+    "location": "חיפה",
+    "bio": "צלם טבע, תמיד עם מצלמה ביד.",
+    "interests": [
+      "קפה",
+      "צילום"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 9
+  },
+  {
+    "email": "amit@loveconnect.local",
+    "username": "amit_mizrahi",
+    "password": "Test123!",
+    "full_name": "עמית מזרחי",
+    "age": 26,
+    "gender": "זכר",
+    "location": "ירושלים",
+    "bio": "מפתח אפליקציות, משחק שחמט באונליין.",
+    "interests": [
+      "טכנולוגיה",
+      "גיימינג"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 11
+  },
+  {
+    "email": "ido@loveconnect.local",
+    "username": "ido_peretz",
+    "password": "Test123!",
+    "full_name": "עידו פרץ",
+    "age": 34,
+    "gender": "זכר",
+    "location": "ירושלים",
+    "bio": "שף במסעדה במרכז העיר, אוהב טיולי שטח.",
+    "interests": [
+      "בישול",
+      "ספורט",
+      "טיולים בטבע"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 14
+  },
+  {
+    "email": "ron@loveconnect.local",
+    "username": "ron_biton",
+    "password": "Test123!",
+    "full_name": "רון ביטון",
+    "age": 21,
+    "gender": "זכר",
+    "location": "באר שבע",
+    "bio": "די-ג'יי בסופי שבוע, סטודנט בשאר הזמן.",
+    "interests": [
+      "מוזיקה",
+      "ריקוד"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 17
+  },
+  {
+    "email": "guy@loveconnect.local",
+    "username": "guy_friedman",
+    "password": "Test123!",
+    "full_name": "גיא פרידמן",
+    "age": 37,
+    "gender": "זכר",
+    "location": "נתניה",
+    "bio": "עורך דין שאוהב היסטוריה ומסעות.",
+    "interests": [
+      "קריאה",
+      "טיולים בעולם"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 22
+  },
+  {
+    "email": "tomer@loveconnect.local",
+    "username": "tomer_azulay",
+    "password": "Test123!",
+    "full_name": "תומר אזולאי",
+    "age": 30,
+    "gender": "זכר",
+    "location": "אשדוד",
+    "bio": "מציל בחוף, משחק כדורעף.",
+    "interests": [
+      "ים",
+      "ספורט"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 27
+  },
+  {
+    "email": "yonatan@loveconnect.local",
+    "username": "yonatan_dahan",
+    "password": "Test123!",
+    "full_name": "יונתן דהן",
+    "age": 27,
+    "gender": "זכר",
+    "location": "חולון",
+    "bio": "עורך וידאו, חובב קולנוע.",
+    "interests": [
+      "סרטים",
+      "גיימינג",
+      "קפה"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 31
+  },
+  {
+    "email": "erez@loveconnect.local",
+    "username": "erez_shapira",
+    "password": "Test123!",
+    "full_name": "ארז שפירא",
+    "age": 38,
+    "gender": "זכר",
+    "location": "הרצליה",
+    "bio": "יזם, מתרגל מדיטציה כל בוקר.",
+    "interests": [
+      "יוגה",
+      "טיולים בטבע"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 36
+  },
+  {
+    "email": "or@loveconnect.local",
+    "username": "or_golan",
+    "password": "Test123!",
+    "full_name": "אור גולן",
+    "age": 23,
+    "gender": "זכר",
+    "location": "כפר סבא",
+    "bio": "שחקן כדורסל חובב, מנגן בגיטרה.",
+    "interests": [
+      "ספורט",
+      "מוזיקה"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 39
+  },
+  {
+    "email": "alon@loveconnect.local",
+    "username": "alon_katz",
+    "password": "Test123!",
+    "full_name": "אלון כץ",
+    "age": 32,
+    "gender": "זכר",
+    "location": "מודיעין",
+    "bio": "מהנדס חשמל, קורא מדע בדיוני.",
+    "interests": [
+      "טכנולוגיה",
+      "קריאה"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 44
+  },
+  {
+    "email": "moshe@loveconnect.local",
+    "username": "moshe_levy",
+    "password": "Test123!",
+    "full_name": "משה לוי",
+    "age": 40,
+    "gender": "זכר",
+    "location": "פתח תקווה",
+    "bio": "אבא לחתול אחד, מבשל ארוחות שישי.",
+    "interests": [
+      "בישול",
+      "חיות מחמד"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 50
+  },
+  {
+    "email": "ben@loveconnect.local",
+    "username": "ben_avraham",
+    "password": "Test123!",
+    "full_name": "בן אברהם",
+    "age": 18,
+    "gender": "זכר",
+    "location": "ראשון לציון",
+    "bio": "רק סיימתי תיכון, מחפש חברים חדשים.",
+    "interests": [
+      "גיימינג",
+      "ספורט"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 6
+  },
+  {
+    "email": "shai@loveconnect.local",
+    "username": "shai_rosen",
+    "password": "Test123!",
+    "full_name": "שי רוזן",
+    "age": 35,
+    "gender": "זכר",
+    "location": "תל אביב",
+    "bio": "מוזיקאי ואמן רחוב.",
+    "interests": [
+      "אמנות",
+      "מוזיקה",
+      "קפה"
+    ],
+    "account_type": "user",
+    "joined_days_ago": 55
+  },
+  {
+    "email": "noam@loveconnect.local",
+    "username": "noam_new",
+    "password": "Test123!",
+    "full_name": "נועם חדש",
+    "age": null,
+    "gender": "זכר",
+    "location": null,
+    "bio": "פרופיל חלקי לצורך בדיקה: אין גיל ואין עיר.",
+    "interests": [],
+    "account_type": "user",
+    "joined_days_ago": 7
+  }
+]

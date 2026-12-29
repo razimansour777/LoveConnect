@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "oxc"],
+  "env": {
+    "browser": true,
+    "es2024": true
+  },
+  "ignorePatterns": ["dist/**"],
+  "rules": {
+    "no-undef": "error",
+    "react/rules-of-hooks": "error",
+    "react/jsx-no-undef": "error",
+    "react/only-export-components": ["warn", { "allowConstantExport": true }]
+  },
+  "overrides": [
+    {
+      "files": ["vite.config.js", "scripts/**"],
+      "env": { "node": true, "browser": false, "es2024": true }
+    }
+  ]
+}
